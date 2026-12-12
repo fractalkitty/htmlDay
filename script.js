@@ -13,7 +13,7 @@ window.onload = function() {
 };
 
 let nounList = [
-	'camarilla,' // a group of courtiers - conspiracy //Jamie Cash
+	'camarilla', // a group of courtiers - conspiracy //Jamie Cash
 	'synchronization', //a group meeting to make clocks
 	'sparkle', //firefly story group - becomes sparkles
 	'podcast',
